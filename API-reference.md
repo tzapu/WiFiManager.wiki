@@ -11,6 +11,27 @@ none
 ##### Return value   
 none
 
+    
+### void WiFiManager::setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
+##### Description    
+Sets a custom ip /gateway /subnet configuration
+##### Signatures
+setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
+##### Arguments
+ip: IP address
+gw: Gateway Address
+sn: Subnet mask
+
+use IPAddress function to create a valid ip chain.
+```
+IPAddress ip(192,168,1,5); 
+IPAddress gw(192,168,1,1); 
+IPAddress sn(255,255,255,0); 
+setAPConfig(ip, gw, sn);
+```
+##### Return value   
+none
+
 ### void WiFiManager::begin()
 ##### Description
 ##### Signatures
@@ -105,7 +126,3 @@ none
 ## Return value    void    setTimeout(unsigned long seconds);
     void    setDebugOutput(boolean debug);
 
-    //sets a custom ip /gateway /subnet configuration
-    void    setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
-    
-    int     serverLoop();
