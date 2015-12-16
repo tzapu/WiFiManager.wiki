@@ -1,5 +1,16 @@
 This is the detailed documentation of every class and function of the WiFiManager library. Some parts have been simplified to be easier to understand, so if you look at the source code, you might see some differences.
 
+
+### void WiFiManager::resetSettings()
+##### Description
+Need to call it only after lib has been started with autoConnect or begin
+##### Signatures
+```void resetSettings()```
+##### Arguments
+none
+##### Return value   
+none
+
 ### void WiFiManager::begin()
 ##### Description
 ##### Signatures
@@ -12,7 +23,7 @@ none
 # Signatures
 `void begin(char const *apName);`
 ## Arguments
-none
+pointer to char array with name of AP
 ## Return value
 none
    
@@ -81,15 +92,7 @@ none
 none
 ## Return value
 
-### void WiFiManager::resetSettings()
-##### Description
-Need to call it only after lib has been started with autoConnect or begin
-##### Signatures
-```void resetSettings()```
-##### Arguments
-none
-##### Return value   
-none
+
 
     //sets timeout before webserver loop ends and exits even if there has been no setup. 
     //usefully for devices that failed to connect at some point and got stuck in a webserver loop
