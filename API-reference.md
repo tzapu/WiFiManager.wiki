@@ -18,9 +18,9 @@ Sets a custom ip /gateway /subnet configuration
 ##### Signatures
 setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
 ##### Arguments
-ip: IP address
-gw: Gateway Address
-sn: Subnet mask
+`ip`: IP address
+`gw`: Gateway Address
+`sn`: Subnet mask
 
 use IPAddress function to create a valid ip chain.
 ```
