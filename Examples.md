@@ -1,6 +1,6 @@
 ## Example Autoconnect
 
-`
+```c++
 #include <ESP8266WiFi.h>          //https://github.com/esp8266/Arduino
 
 //needed for library
@@ -39,10 +39,12 @@ void loop() {
     // put your main code here, to run repeatedly:
     
 }
-`
+```
 
 ## Example AutoConnect With Timeout
-`#include <ESP8266WiFi.h>          //https://github.com/esp8266/Arduino
+
+```c++
+#include <ESP8266WiFi.h>          //https://github.com/esp8266/Arduino
 
 //needed for library
 #include <DNSServer.h>
@@ -87,4 +89,4 @@ void loop() {
   // put your main code here, to run repeatedly:
 
 }
-`
+```
