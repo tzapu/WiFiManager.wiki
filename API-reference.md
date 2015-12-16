@@ -1,6 +1,6 @@
 This is the detailed documentation of every class and function of the WiFiManager library. Some parts have been simplified to be easier to understand, so if you look at the source code, you might see some differences.
 
-### WiFiManager::void begin()
+### void WiFiManager::begin()
 ##### Description
 ##### Signatures
 `void begin();`
