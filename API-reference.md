@@ -80,13 +80,16 @@ none
 ## Arguments
 none
 ## Return value
-    void    resetSettings();
 
-# Signatures
-
-## Arguments
+### void WiFiManager::resetSettings()
+##### Description
+Need to call it only after lib has been started with autoConnect or begin
+##### Signatures
+```void resetSettings()```
+##### Arguments
 none
-## Return value   String  urldecode(const char*);
+##### Return value   
+none
 
     //sets timeout before webserver loop ends and exits even if there has been no setup. 
     //usefully for devices that failed to connect at some point and got stuck in a webserver loop
