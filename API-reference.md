@@ -1,5 +1,28 @@
 This is the detailed documentation of every class and function of the WiFiManager library. Some parts have been simplified to be easier to understand, so if you look at the source code, you might see some differences.
 
+### boolean WiFiManager::autoConnect()
+##### Description
+Call this function to start connection automatically, if not have saved a value, enter in AP mode.
+The name of the SSID will be "ESP" + ID chip;
+
+##### Signatures
+```boolean autoConnect();```
+##### Arguments
+none
+##### Return value
+Boolean, true if connected
+
+### boolean WiFiManager::autoConnect(char const *apName);
+##### Description
+Call this function to start connection automatically, if not have saved a value, enter in AP mode.
+The name of the SSID will be "ESP" + ID chip;
+##### Signatures
+```boolean autoConnect(char const *apName)```
+##### Arguments
+Desired SSID name.
+Note: in the version staging of ArduinoESP8266 does not work and always puts IA_THINKER or random SSID
+##### Return value
+Boolean, true if connected
 
 ### void WiFiManager::resetSettings()
 ##### Description
@@ -11,7 +34,6 @@ none
 ##### Return value   
 none
 
-    
 ### void WiFiManager::setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
 ##### Description    
 Sets a custom ip /gateway /subnet configuration
@@ -32,97 +54,41 @@ setAPConfig(ip, gw, sn);
 ##### Return value   
 none
 
-### void WiFiManager::begin()
-##### Description
+### void WiFiManager::setAPCallback( void (*func)(void) );
+##### Description    
+Set function callback when enter in AP mode
 ##### Signatures
-`void begin();`
+void setAPCallback( void (*func)(void) );
+##### Arguments
+pointer to function callback
+
+### boolean WiFiManager::hasConnected()
+##### Description 
+It indicates whether it was possible to connect to a network
+##### Signatures
+```boolean hasConnected();```
 ##### Arguments
 none
-### Return value
-none
-
-# Signatures
-`void begin(char const *apName);`
-## Arguments
-pointer to char array with name of AP
-## Return value
-none
-   
+##### Return value    
+Returns true if the connection was successful    
     
-# Signatures
+### void WiFiManager::setTimeout(unsigned long seconds);
+##### Description 
+Sets timeout before webserver loop ends and exits even if there has been no setup. 
+Usefully for devices that failed to connect at some point and got stuck in a webserver loop in seconds
+##### Signatures
+```void setTimeout(unsigned long seconds)```
+##### Arguments
+`seconds` time in seconds
+##### Return value    
+none  
 
-## Arguments
-none
-## Return value
-
-    boolean autoConnect();
-
-# Signatures
-boolean autoConnect(char const *apName);
-## Arguments
-none
-## Return value
-    
-# Signatures
-boolean hasConnected();
-## Arguments
-none
-## Return value    
-    
-    
-# Signatures
-String  beginConfigMode(void);
-## Arguments
-none
-## Return value    
-
-# Signatures
-void    startWebConfig();
-## Arguments
-none
-## Return value
-    
-# Signatures
-String  getSSID();
-## Arguments
-none
-## Return value   
-    
-# Signatures
-
-## Arguments
-none
-## Return value
-    String  getPassword();
-
-# Signatures
-
-## Arguments
-none
-## Return value    void    setSSID(String s);
-
-# Signatures
-
-## Arguments
-none
-## Return value    void    setPassword(String p);
-
-# Signatures
-
-## Arguments
-none
-## Return value
-
-
-
-    //sets timeout before webserver loop ends and exits even if there has been no setup. 
-    //usefully for devices that failed to connect at some point and got stuck in a webserver loop
-    //in seconds
-# Description
-# Signatures
-
-## Arguments
-none
-## Return value    void    setTimeout(unsigned long seconds);
-    void    setDebugOutput(boolean debug);
-
+### void WiFiManager::setDebugOutput(boolean debug)
+##### Description 
+Activate the serial output for debug
+##### Signatures
+```void setDebugOutput(boolean debug)```
+##### Arguments
+`debug` true if you want send to serial debug
+##### Return value    
+none  
