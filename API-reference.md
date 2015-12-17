@@ -86,6 +86,8 @@ none
 ### void WiFiManager::setDebugOutput(boolean debug)
 ##### Description 
 Activate the serial output for debug
+Debug is enabled by default on Serial. To disable add before autoConnect
+
 ##### Signatures
 ```void setDebugOutput(boolean debug)```
 ##### Arguments
