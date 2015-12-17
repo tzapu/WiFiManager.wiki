@@ -6,7 +6,7 @@ Call this function to start connection automatically, if not have saved a value,
 The name of the SSID will be "ESP" + ID chip;
 
 ##### Signatures
-```boolean autoConnect();```
+```boolean autoConnect()```
 ##### Arguments
 none
 ##### Return value
@@ -54,11 +54,11 @@ setAPConfig(ip, gw, sn);
 ##### Return value   
 none
 
-### void WiFiManager::setAPCallback( void (*func)(void) );
+### void WiFiManager::setAPCallback( void (*func)(void) )
 ##### Description    
 Set function callback when enter in AP mode
 ##### Signatures
-void setAPCallback( void (*func)(void) );
+```void setAPCallback( void (*func)(void) )```
 ##### Arguments
 pointer to function callback
 
@@ -66,7 +66,7 @@ pointer to function callback
 ##### Description 
 It indicates whether it was possible to connect to a network
 ##### Signatures
-```boolean hasConnected();```
+```boolean hasConnected()```
 ##### Arguments
 none
 ##### Return value    
