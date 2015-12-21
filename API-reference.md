@@ -85,6 +85,16 @@ It indicates whether it was possible to connect to a network
 none
 ##### Return value    
 Returns true if the connection was successful    
+
+#### Example
+```
+wifiManager.setAPCallback(configModeCallback);
+
+void configModeCallback () {
+  Serial.println("Entered config mode");
+  Serial.println(WiFi.softAPIP());
+}
+```
     
 ### void WiFiManager::setTimeout(unsigned long seconds);
 ##### Description 
