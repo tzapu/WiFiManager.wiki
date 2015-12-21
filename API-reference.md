@@ -19,7 +19,21 @@ The name of the SSID will be "ESP" + ID chip;
 ##### Signatures
 ```boolean autoConnect(char const *apName)```
 ##### Arguments
-Desired SSID name.
+```apName ```Desired SSID name.
+Note: in the version staging of ArduinoESP8266 does not work and always puts IA_THINKER or random SSID
+##### Return value
+Boolean, true if connected
+
+### boolean WiFiManager::autoConnect(char const *apName, char const *apPasswd);
+##### Description
+You can and should password protect the configuration access point. Simply add the password as a second parameter to autoConnect. A short password seems to have unpredictable results so use one that's around 8 characters or more in length.
+If not have saved a value, enter in AP mode. The name of the SSID will be "ESP" + ID chip;
+##### Signatures
+```boolean autoConnect(char const *apName, char const *apPasswd)```
+##### Arguments
+```apName ``` Desired SSID name.
+```apPasswd``` pre-entered password
+
 Note: in the version staging of ArduinoESP8266 does not work and always puts IA_THINKER or random SSID
 ##### Return value
 Boolean, true if connected
@@ -94,3 +108,14 @@ Debug is enabled by default on Serial. To disable add before autoConnect
 `debug` true if you want send to serial debug
 ##### Return value    
 none  
+
+
+### String WiFiManager::urldecode(const char*)
+##### Description 
+Decode values from URL
+##### Signatures
+```String  urldecode(const char* scr)```
+##### Arguments
+`scr` pointer to array of char, to decode values from URL
+##### Return value    
+String object
