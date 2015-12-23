@@ -1,5 +1,6 @@
 This is the detailed documentation of every class and function of the WiFiManager library. Some parts have been simplified to be easier to understand, so if you look at the source code, you might see some differences.
 
+
 ### boolean WiFiManager::autoConnect()
 ##### Description
 Call this function to start connection automatically, if not have saved a value, enter in AP mode.
@@ -12,6 +13,8 @@ none
 ##### Return value
 Boolean, true if connected
 
+---
+
 ### boolean WiFiManager::autoConnect(char const *apName);
 ##### Description
 Call this function to start connection automatically, if not have saved a value, enter in AP mode.
@@ -23,6 +26,8 @@ The name of the SSID will be "ESP" + ID chip;
 Note: in the version staging of ArduinoESP8266 does not work and always puts IA_THINKER or random SSID
 ##### Return value
 Boolean, true if connected
+
+---
 
 ### boolean WiFiManager::autoConnect(char const *apName, char const *apPasswd);
 ##### Description
@@ -38,6 +43,7 @@ Note: in the version staging of ArduinoESP8266 does not work and always puts IA_
 ##### Return value
 Boolean, true if connected
 
+
 ### void WiFiManager::resetSettings()
 ##### Description
 Need to call it only after lib has been started with autoConnect or begin
@@ -47,6 +53,8 @@ Need to call it only after lib has been started with autoConnect or begin
 none
 ##### Return value   
 none
+
+---
 
 ### void WiFiManager::setAPConfig(IPAddress ip, IPAddress gw, IPAddress sn);
 ##### Description    
@@ -68,6 +76,8 @@ setAPConfig(ip, gw, sn);
 ##### Return value   
 none
 
+---
+
 ### void WiFiManager::setAPCallback( void (*func)(void) )
 ##### Description    
 Set function callback when enter in AP mode
@@ -75,6 +85,8 @@ Set function callback when enter in AP mode
 ```void setAPCallback( void (*func)(void) )```
 ##### Arguments
 pointer to function callback
+
+---
 
 ### boolean WiFiManager::hasConnected()
 ##### Description 
@@ -95,7 +107,9 @@ void configModeCallback () {
   Serial.println(WiFi.softAPIP());
 }
 ```
-    
+   
+--- 
+
 ### void WiFiManager::setTimeout(unsigned long seconds);
 ##### Description 
 Sets timeout before webserver loop ends and exits even if there has been no setup. 
@@ -106,6 +120,8 @@ Usefully for devices that failed to connect at some point and got stuck in a web
 `seconds` time in seconds
 ##### Return value    
 none  
+
+---
 
 ### void WiFiManager::setDebugOutput(boolean debug)
 ##### Description 
@@ -119,6 +135,7 @@ Debug is enabled by default on Serial. To disable add before autoConnect
 ##### Return value    
 none  
 
+---
 
 ### String WiFiManager::urldecode(const char*)
 ##### Description 
