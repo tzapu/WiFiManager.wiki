@@ -1,3 +1,5 @@
+**This is draft outline for NEW API additions**
+
 # Public Methods
 
 ## autoConnect()
