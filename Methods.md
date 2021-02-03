@@ -1,4 +1,4 @@
-**This is draft outline for NEW API additions**
+**This is draft outline for NEW API additions to be added to API reference**
 
 # Public Methods
 
