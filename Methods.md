@@ -6,7 +6,7 @@
 
 # Public Methods
 
-## autoConnect() :blue_book:
+## autoConnect() :green_book:
 ### autoConnect(char const *apName, char const *apPassword = NULL) :blue_book:
 _auto connect to saved wifi, or custom, and start config portal on failures_
 
