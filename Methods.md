@@ -1,5 +1,9 @@
 **This is draft outline for NEW API additions to be added to API reference**
 
+📘 = NEW Methods
+📗 = Existing Methods
+📙 = Legacy/deprecated
+
 # Public Methods
 
 ## autoConnect() :blue_book:
