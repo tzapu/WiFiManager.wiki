@@ -1,3 +1,5 @@
+# All Examples are included in the source /examples folder
+
 ## Example Autoconnect
 
 ```c++
